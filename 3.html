@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CyberForum/CyberLab — AGI‑getriebene Fundraising‑Automatisierung (DE)</title>
+<meta name="description" content="Innovation-first, FOMO‑Visualisierung: Do‑Nothing vs. AGI/LLM‑Multiagenten. Konservative, DE/EU‑konforme Annahmen. 5/10/20 Jahre, kumulatives Kapital, pro‑Person‑Auszahlung." />
+<style>
+:root{
+  --bg:#0b0e12;--card:#11161d;--ink:#e8f0ff;--mut:#9bb0c8;--pri:#5fa8ff;--acc:#7cffc4;--hot:#ff6b6b;--grid:#1a2230;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:28px 18px 64px}
+h1{margin:0 0 6px 0;font-size:28px}
+.sub{color:var(--mut);font-size:14px;margin-bottom:8px}
+.badge{display:inline-block;background:#0e141e;border:1px solid #203047;color:var(--mut);padding:6px 10px;border-radius:8px;margin-right:8px;margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.card{background:var(--card);border:1px solid var(--grid);border-radius:14px;padding:16px}
+.card h3{margin:0 0 8px 0;font-size:18px}
+.kv{color:var(--mut);font-size:13px;margin:6px 0}
+.list{margin:0;padding-left:18px}
+.chart{width:100%;height:300px;border-radius:10px;background:#0e131b;border:1px solid var(--grid)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;color:var(--mut);font-size:12px;margin-top:6px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:var(--pri)}
+.dot.acc{background:var(--acc)}
+.dot.hot{background:var(--hot)}
+.pill{display:inline-block;background:#0f141d;border:1px solid #1c2636;border-radius:999px;padding:6px 10px;font-weight:600;margin:2px 6px 2px 0}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+@media (max-width:900px){ .grid{grid-template-columns:repeat(6,1fr)} }
+@media (max-width:640px){ .grid{grid-template-columns:repeat(2,1fr)} }
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px;border-bottom:1px solid var(--grid);text-align:left}
+th{color:var(--mut);font-weight:600}
+input[type=range]{width:100%}
+.small{font-size:12px;color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>AGI‑getriebene Fundraising‑Automatisierung</h1>
+    <div class="sub">FOMO‑Vergleich: <b>„Nichts tun“</b> vs. <b>LLM‑Multiagenten (GPT/Anthropic)</b> — konservative, DE/EU‑konforme Projektionen.</div>
+    <div>
+      <span class="badge">Adresse: CEO, CyberForum/CyberLab (76133 Karlsruhe)</span>
+      <span class="badge">Horizont: 5 • 10 • 20 Jahre</span>
+      <span class="badge">Stand heute: Umsatz ≈ <span class="mono">€9.7M</span></span>
+    </div>
+  </header>
+
+  <!-- FOMO Line: Revenue Trajectories -->
+  <section class="card" style="margin-top:14px">
+    <h3>Umsatzpfade: Do‑Nothing vs. AGI/LLM‑Agenten</h3>
+    <div id="revLine" class="chart"></div>
+    <div class="legend">
+      <span><i class="dot"></i> Do‑Nothing (2% CAGR)</span>
+      <span><i class="dot acc"></i> LLM‑Agenten (→ €48.5M in Jahr 3, dann 8% CAGR)</span>
+    </div>
+    <div class="kv">Parameter unten änderbar (konservativ vorbelegt).</div>
+  </section>
+
+  <!-- Cumulative Cash & Per‑Person -->
+  <section class="grid" style="margin-top:14px">
+    <div class="card" style="grid-column:span 6">
+      <h3>Kumuliertes freies Kapital</h3>
+      <div id="cumArea" class="chart"></div>
+      <div class="legend">
+        <span><i class="dot"></i> Do‑Nothing (Marge 10%)</span>
+        <span><i class="dot acc"></i> LLM‑Agenten (Marge 18%)</span>
+      </div>
+    </div>
+    <div class="card" style="grid-column:span 6">
+      <h3>Pro‑Person‑Auszahlung (Pool‑Anteil)</h3>
+      <div id="payoutBar" class="chart"></div>
+      <div class="kv">Berechnung: <span class="mono">ΔKapital × Pool% ÷ Personen</span></div>
+      <table>
+        <tr><th>Pool‑Anteil</th><td><input id="pool" type="range" min="1" max="30" value="10"> <span class="mono" id="poolVal">10%</span></td></tr>
+        <tr><th>Personen</th><td><input id="people" type="range" min="1" max="15" value="5"> <span class="mono" id="peopleVal">5</span></td></tr>
+      </table>
+      <div class="small">Hinweis: konservative Annahmen; reale Ausschüttungen hängen von Governance/Verträgen ab.</div>
+    </div>
+  </section>
+
+  <!-- Contributions -->
+  <section class="card" style="margin-top:14px">
+    <h3>Ursache des Mehrertrags (LLM‑Agentik, jährlich ab Jahr 3)</h3>
+    <div id="stackBar" class="chart"></div>
+    <div class="legend">
+      <span><i class="dot"></i> Grant‑Automation</span>
+      <span><i class="dot acc"></i> Sponsoring‑KI</span>
+      <span><i class="dot hot"></i> Alumni‑Equity + Digital</span>
+    </div>
+    <div class="kv">Beispiel: €48.5M Gesamt (konservativ) in Jahr 3 ≈ Grants 30, Members 8.5, Consulting 6, RE 3, Events 1 (aus früherer Schätzung).</div>
+  </section>
+
+  <!-- How agents create lift -->
+  <section class="grid" style="margin-top:14px">
+    <div class="card" style="grid-column:span 6">
+      <h3>LLM‑Multiagenten (Beispiele)</h3>
+      <ul class="list">
+        <li><b>Grant‑Radar:</b> tägliche EU‑Ausschreibungen, Matching, Deadlines.</li>
+        <li><b>Proposal‑Auto‑Draft:</b> Texte, Budget, Gantt, KPIs, ESG, Risiko.</li>
+        <li><b>Compliance‑Assembler:</b> DSGVO, Vergabe, KYC/AML, Anhänge.</li>
+        <li><b>Vis‑Generator:</b> Charts/Infografik/Reports, konsistentes CI.</li>
+        <li><b>Post‑Award‑Reporting:</b> Kennzahlen, Meilensteine, Audit‑Trail.</li>
+      </ul>
+      <div class="kv">Modelle: GPT / Anthropic • Orchestrierung: Multi‑Agent‑Pipelines • Qualität: Mensch‑im‑Loop.</div>
+    </div>
+    <div class="card" style="grid-column:span 6">
+      <h3>Funnel‑Effekt (12–18 Monate)</h3>
+      <div id="funnel" class="chart"></div>
+      <div class="legend">
+        <span><i class="dot"></i> Do‑Nothing</span>
+        <span><i class="dot acc"></i> LLM‑Agenten</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Controls -->
+  <section class="card" style="margin-top:14px">
+    <h3>Parameter (anpassbar, konservativ voreingestellt)</h3>
+    <table>
+      <tr><th>Startumsatz</th><td><span class="mono">€9.7M</span></td></tr>
+      <tr><th>Do‑Nothing CAGR</th><td><input id="dnCagr" type="range" min="0" max="5" value="2"> <span class="mono" id="dnCagrVal">2%</span></td></tr>
+      <tr><th>LLM‑Umsatz in Jahr 3</th><td><input id="y3" type="range" min="20" max="80" value="48"> <span class="mono" id="y3Val">€48M</span></td></tr>
+      <tr><th>LLM CAGR ab Jahr 4</th><td><input id="aiCagr" type="range" min="4" max="15" value="8"> <span class="mono" id="aiCagrVal">8%</span></td></tr>
+      <tr><th>Marge Do‑Nothing</th><td><input id="dnMargin" type="range" min="5" max="20" value="10"> <span class="mono" id="dnMarginVal">10%</span></td></tr>
+      <tr><th>Marge LLM‑Agenten</th><td><input id="aiMargin" type="range" min="10" max="30" value="18"> <span class="mono" id="aiMarginVal">18%</span></td></tr>
+    </table>
+  </section>
+
+  <footer class="small" style="margin-top:10px">
+    DE/EU‑konforme Annahmen; Zahlen konservativ und lokal plausibilisiert. Ziel: FOMO sichtbar machen, ohne Übertreibung.
+  </footer>
+</div>
+
+<script>
+// Utilities
+function el(id){ return document.getElementById(id); }
+function fmt(x){ return '€' + x.toFixed(1) + 'M'; }
+
+// Defaults
+let startRev = 9.7;
+function computeTrajectories(dnCagr, aiY3, aiCagr){
+  const years = [...Array(21).keys()]; // 0..20
+  // Do-Nothing: start 9.7, CAGR dnCagr
+  const dn = years.map(i => startRev*Math.pow(1+dnCagr, i));
+  // AI path: ramp linearly to aiY3 by Y3, then CAGR aiCagr
+  const ai = [];
+  for(let i=0;i<=3;i++){
+    const v = startRev + (aiY3 - startRev)*(i/3);
+    ai.push(v);
+  }
+  for(let i=4;i<=20;i++){
+    ai.push(ai[ai.length-1]*(1+aiCagr));
+  }
+  return {years, dn, ai};
+}
+
+function cum(arr, margin){
+  const prof = arr.map(v => v*margin);
+  const cumu = [];
+  prof.reduce((acc,v,idx)=>{ const nv = acc+v; cumu[idx]=nv; return nv; }, 0);
+  return {prof, cumu};
+}
+
+// Draw simple lines/areas/bars
+function drawLine(elm, ys1, ys2, labels, colors){
+  const dpr = Math.max(1, window.devicePixelRatio||1);
+  const W=elm.clientWidth, H=elm.clientHeight;
+  const c=document.createElement('canvas'); c.width=W*dpr; c.height=H*dpr; c.style.width=W+'px'; c.style.height=H+'px';
+  const ctx=c.getContext('2d'); ctx.scale(dpr,dpr);
+  ctx.fillStyle='#0b0e12'; ctx.fillRect(0,0,W,H);
+  const padL=46,padR=12,padT=10,padB=24;
+  const innerW=W-padL-padR, innerH=H-padT-padB;
+  const max=Math.max(...ys1,...ys2)*1.15;
+  ctx.strokeStyle='#1a2230'; ctx.lineWidth=1;
+  for(let i=0;i<=5;i++){ const y=padT+innerH-(i/5)*innerH; ctx.beginPath(); ctx.moveTo(padL,y); ctx.lineTo(W-padR,y); ctx.stroke();
+    const v=(max*(i/5)).toFixed(0); ctx.fillStyle='#9bb0c8'; ctx.font='12px system-ui'; ctx.fillText(v,6,y+4); }
+  function pathLine(arr,color){
+    ctx.beginPath();
+    arr.forEach((v,i)=>{
+      const x = padL + (i/(arr.length-1))*innerW;
+      const y = padT + innerH - (v/max)*innerH;
+      if(i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+    });
+    ctx.strokeStyle=color; ctx.lineWidth=2; ctx.stroke();
+  }
+  pathLine(ys1, colors[0]); pathLine(ys2, colors[1]);
+  elm.innerHTML=''; elm.appendChild(c);
+}
+
+function drawArea(elm, ys1, ys2, colors){
+  const dpr=Math.max(1, window.devicePixelRatio||1);
+  const W=elm.clientWidth,H=elm.clientHeight;
+  const c=document.createElement('canvas'); c.width=W*dpr; c.height=H*dpr; c.style.width=W+'px'; c.style.height=H+'px';
+  const ctx=c.getContext('2d'); ctx.scale(dpr,dpr);
+  ctx.fillStyle='#0b0e12'; ctx.fillRect(0,0,W,H);
+  const padL=46,padR=12,padT=10,padB=24;
+  const innerW=W-padL-padR, innerH=H-padT-padB;
+  const max=Math.max(...ys1,...ys2)*1.15;
+  ctx.strokeStyle='#1a2230'; ctx.lineWidth=1;
+  for(let i=0;i<=5;i++){ const y=padT+innerH-(i/5)*innerH; ctx.beginPath(); ctx.moveTo(padL,y); ctx.lineTo(W-padR,y); ctx.stroke();
+    const v=(max*(i/5)).toFixed(0); ctx.fillStyle='#9bb0c8'; ctx.font='12px system-ui'; ctx.fillText(v,6,y+4); }
+  function area(arr,color){
+    ctx.beginPath();
+    arr.forEach((v,i)=>{
+      const x = padL + (i/(arr.length-1))*innerW;
+      const y = padT + innerH - (v/max)*innerH;
+      if(i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+    });
+    ctx.lineTo(padL+innerW,padT+innerH); ctx.lineTo(padL,padT+innerH); ctx.closePath();
+    ctx.fillStyle=color; ctx.globalAlpha=0.5; ctx.fill(); ctx.globalAlpha=1;
+  }
+  area(ys1, colors[0]); area(ys2, colors[1]);
+  elm.innerHTML=''; elm.appendChild(c);
+}
+
+function drawBars(elm, labels, a, b, colors){
+  const dpr=Math.max(1, window.devicePixelRatio||1);
+  const W=elm.clientWidth,H=elm.clientHeight;
+  const c=document.createElement('canvas'); c.width=W*dpr; c.height=H*dpr; c.style.width=W+'px'; c.style.height=H+'px';
+  const ctx=c.getContext('2d'); ctx.scale(dpr,dpr);
+  ctx.fillStyle='#0b0e12'; ctx.fillRect(0,0,W,H);
+  const padL=56,padR=14,padT=10,padB=24;
+  const innerW=W-padL-padR, innerH=H-padT-padB;
+  const max=Math.max(...a,...b)*1.15;
+  ctx.strokeStyle='#1a2230'; ctx.lineWidth=1;
+  for(let i=0;i<=5;i++){ const y=padT+innerH-(i/5)*innerH; ctx.beginPath(); ctx.moveTo(padL,y); ctx.lineTo(W-padR,y); ctx.stroke();
+    const v=(max*(i/5)).toFixed(1); ctx.fillStyle='#9bb0c8'; ctx.font='12px system-ui'; ctx.fillText(v,6,y+4); }
+  const n=labels.length, groupW=innerW/n, barW=(groupW*0.6)/2, gap=groupW*0.4;
+  for(let i=0;i<n;i++){
+    const x0=padL+i*groupW+gap/2;
+    ctx.fillStyle='#9bb0c8'; ctx.font='12px system-ui'; ctx.fillText(labels[i], x0, H-8);
+    const hA=(a[i]/max)*innerH; ctx.fillStyle=colors[0]; ctx.fillRect(x0, padT+innerH-hA, barW, hA);
+    const hB=(b[i]/max)*innerH; ctx.fillStyle=colors[1]; ctx.fillRect(x0+barW+6, padT+innerH-hB, barW, hB);
+  }
+  elm.innerHTML=''; elm.appendChild(c);
+}
+
+function drawStack(elm, labels, s1, s2, s3, colors){
+  const dpr=Math.max(1, window.devicePixelRatio||1);
+  const W=elm.clientWidth,H=elm.clientHeight;
+  const c=document.createElement('canvas'); c.width=W*dpr; c.height=H*dpr; c.style.width=W+'px'; c.style.height=H+'px';
+  const ctx=c.getContext('2d'); ctx.scale(dpr,dpr);
+  ctx.fillStyle='#0b0e12'; ctx.fillRect(0,0,W,H);
+  const padL=56,padR=14,padT=10,padB=24;
+  const innerW=W-padL-padR, innerH=H-padT-padB;
+  const totals = labels.map((_,i)=>s1[i]+s2[i]+s3[i]);
+  const max=Math.max(...totals)*1.15;
+  ctx.strokeStyle='#1a2230'; ctx.lineWidth=1;
+  for(let i=0;i<=5;i++){ const y=padT+innerH-(i/5)*innerH; ctx.beginPath(); ctx.moveTo(padL,y); ctx.lineTo(W-padR,y); ctx.stroke();
+    const v=(max*(i/5)).toFixed(1); ctx.fillStyle='#9bb0c8'; ctx.font='12px system-ui'; ctx.fillText(v,6,y+4); }
+  const n=labels.length, groupW=innerW/n, barW=(groupW*0.6), gap=groupW*0.4;
+  for(let i=0;i<n;i++){
+    const x0=padL+i*groupW+gap/2;
+    ctx.fillStyle='#9bb0c8'; ctx.font='12px system-ui'; ctx.fillText(labels[i], x0, H-8);
+    let base=padT+innerH;
+    const parts=[{v:s1[i],c:colors[0]},{v:s2[i],c:colors[1]},{v:s3[i],c:colors[2]}];
+    parts.forEach(p=>{
+      const h=(p.v/max)*innerH; base -= h; ctx.fillStyle=p.c; ctx.fillRect(x0, base, barW, h);
+    });
+  }
+  elm.innerHTML=''; elm.appendChild(c);
+}
+
+// Initial compute + draw
+function update(){
+  const dnCagr = +el('dnCagr').value/100;
+  const aiY3 = +el('y3').value;
+  const aiCagr = +el('aiCagr').value/100;
+  const dnMargin = +el('dnMargin').value/100;
+  const aiMargin = +el('aiMargin').value/100;
+  el('dnCagrVal').textContent = (dnCagr*100).toFixed(0)+'%';
+  el('y3Val').textContent = '€'+aiY3+'M';
+  el('aiCagrVal').textContent = (aiCagr*100).toFixed(0)+'%';
+  el('dnMarginVal').textContent = (dnMargin*100).toFixed(0)+'%';
+  el('aiMarginVal').textContent = (aiMargin*100).toFixed(0)+'%';
+
+  const {years, dn, ai} = computeTrajectories(dnCagr, aiY3, aiCagr);
+  drawLine(el('revLine'), dn, ai, years, ['#5fa8ff','#7cffc4']);
+
+  const dnCum = cum(dn, dnMargin).cumu;
+  const aiCum = cum(ai, aiMargin).cumu;
+  drawArea(el('cumArea'), dnCum, aiCum, ['#5fa8ff','#7cffc4']);
+
+  // Per-person payout: Delta at Y5, Y10, Y20
+  const pool = +el('pool').value/100;
+  const people = +el('people').value;
+  el('poolVal').textContent = (pool*100).toFixed(0)+'%';
+  el('peopleVal').textContent = people;
+
+  const idx5=5, idx10=10, idx20=20;
+  const delta5 = Math.max(aiCum[idx5]-dnCum[idx5],0);
+  const delta10 = Math.max(aiCum[idx10]-dnCum[idx10],0);
+  const delta20 = Math.max(aiCum[idx20]-dnCum[idx20],0);
+  const per5 = (delta5*pool)/people;
+  const per10 = (delta10*pool)/people;
+  const per20 = (delta20*pool)/people;
+  drawBars(el('payoutBar'), ['5J','10J','20J'], [0,0,0], [per5,per10,per20], ['#5fa8ff','#ff6b6b']);
+
+  // Stack contribution example at Y3
+  // Split the incremental revenue (ai[y3]-dn[y3]) across buckets
+  const y3Idx=3;
+  const incY3 = Math.max(ai[y3Idx]-dn[y3Idx],0);
+  // allocate (rough, illustrative): grants 60%, sponsoring 25%, alumni+digital 15%
+  const g = incY3*0.60, s = incY3*0.25, a = incY3*0.15;
+  drawStack(el('stackBar'), ['Y3'], [g], [s], [a], ['#5fa8ff','#7cffc4','#ff6b6b']);
+
+  // Funnel improvement
+  drawBars(el('funnel'), ['Prospects','Qual','Angebot','Zuschlag'], [100,60,35,15], [120,80,50,25], ['#5fa8ff','#7cffc4']);
+}
+
+['dnCagr','y3','aiCagr','dnMargin','aiMargin','pool','people'].forEach(id=>el(id).addEventListener('input', update));
+window.addEventListener('resize', update);
+update();
+</script>
+</body>
+</html>

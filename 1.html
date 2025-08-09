@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CyberForum/CyberLab — Strategischer Umsatzplan (DE)</title>
+<meta name="description" content="Einseitiger, revisionssicherer Wachstumsplan mit KPI‑Dashboard, EU‑Fördermittel, Compliance & Roadmap. Alle Grafiken inline." />
+<meta property="og:title" content="CyberForum/CyberLab — Strategischer Umsatzplan (DE)" />
+<meta property="og:description" content="Klar. Nüchtern. Messbar. KPI, Fördermittel, Roadmap. 1 Datei." />
+<meta property="og:type" content="website" />
+<style>
+  :root{
+    --bg:#0b0e12;--card:#11161d;--ink:#e8f0ff;--mut:#9bb0c8;--pri:#5fa8ff;--acc:#7cffc4;--warn:#ffd166;--hot:#ff6b6b;--ok:#27d17f;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif}
+  a{color:var(--pri);text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:28px 18px 64px}
+  header{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
+  h1{font-size:28px;line-height:1.1;margin:0}
+  .sub{color:var(--mut);font-size:14px}
+  .cta{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{padding:10px 14px;border-radius:10px;background:var(--pri);color:#001635;font-weight:700;border:0;cursor:pointer}
+  .btn.alt{background:var(--acc);}
+  .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+  .card{background:var(--card);border:1px solid #1a2230;border-radius:14px;padding:16px}
+  .card h3{margin:0 0 10px 0;font-size:18px}
+  .kv{color:var(--mut);font-size:13px;margin:6px 0}
+  @media (max-width:900px){ .grid{grid-template-columns:repeat(6,1fr)} }
+  @media (max-width:640px){ .grid{grid-template-columns:repeat(2,1fr)} }
+  .kpi{display:flex;gap:10px;flex-wrap:wrap}
+  .pill{background:#0f141d;border:1px solid #1c2636;border-radius:999px;padding:8px 12px;font-weight:600}
+  .badge{padding:6px 10px;border-radius:8px;background:#0e141e;border:1px solid #203047;color:var(--mut);font-size:12px}
+  .ok{color:var(--ok)} .warn{color:var(--warn)} .hot{color:var(--hot)}
+  .list{margin:0;padding-left:18px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:900px){ .two{grid-template-columns:1fr} }
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{padding:8px;border-bottom:1px solid #1a2230;text-align:left}
+  th{color:var(--mut);font-weight:600}
+  .chart{width:100%;height:280px;border-radius:10px;background:#0e131b;border:1px solid #1a2230;position:relative;overflow:hidden}
+  .legend{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;color:var(--mut);font-size:12px}
+  .dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:var(--pri)}
+  .dot.acc{background:var(--acc)} .dot.hot{background:var(--hot)}
+  .mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+  footer{margin-top:28px;color:var(--mut);font-size:12px;text-align:center}
+  /* Progress bars */
+  .prog{height:10px;background:#0e141e;border:1px solid #203047;border-radius:6px;overflow:hidden}
+  .bar{height:100%;background:linear-gradient(90deg,var(--pri),var(--acc));width:0%}
+  .fadein{animation:fadein .6s ease forwards}
+  @keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>CyberForum/CyberLab — Strategischer Umsatzplan</h1>
+        <div class="sub">Nüchtern • Revisionssicher • Messbar — 5×/10×/100× • 1 Datei</div>
+      </div>
+      <div class="cta">
+        <a href="#contact" class="btn">📞 30‑Min Termin</a>
+        <a href="#roadmap" class="btn alt">📍 90‑Tage‑Plan</a>
+      </div>
+    </header>
+
+    <!-- Leitplanken -->
+    <section class="grid fadein" style="margin-bottom:10px">
+      <div class="card" style="grid-column:span 4">
+        <h3>Ausgangslage</h3>
+        <div class="kpi">
+          <div class="pill mono">$9.7M</div>
+          <div class="badge">Fördermittel 60–70%</div>
+          <div class="badge">Mitgliedsbeiträge 15–20%</div>
+          <div class="badge">Beratung 10–15%</div>
+          <div class="badge">Immobilien 5–10%</div>
+          <div class="badge">Events 3–5%</div>
+        </div>
+        <div class="kv">Ziel: Fokus auf nachweisbare Wirkung, Compliance & Skalierung ohne Hype.</div>
+      </div>
+      <div class="card" style="grid-column:span 4">
+        <h3>Zielbild</h3>
+        <div class="kpi">
+          <div class="pill mono ok">5× → $48.5M</div>
+          <div class="pill mono ok">10× → $97M</div>
+          <div class="pill mono hot">100× → $970M</div>
+        </div>
+        <div class="kv">Voraussetzung: EU‑Förderdiversifikation, Premium‑Mitgliedschaft, hochwertige Beratung, Flächen mit Nutzen.</div>
+      </div>
+      <div class="card" style="grid-column:span 4">
+        <h3>Governance & Sicherheit</h3>
+        <ul class="list">
+          <li>Datenschutz by design (DSGVO), Informationssicherheit (ISO/IEC 27001).</li>
+          <li>Transparenzberichte: geprüfte KPIs, Audit‑Trail.</li>
+          <li>Vergaberecht & Kofinanzierung sauber dokumentiert.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Kritische Schwächen / Fix -->
+    <section class="two fadein">
+      <div class="card">
+        <h3>Kritische Website‑Lücken → Risiko Fördermittel</h3>
+        <ol class="list">
+          <li><b>Wirkung/KPI</b>: keine Zahlen (Jobs/Patente/Erfolge).</li>
+          <li><b>EU‑Ausrichtung</b>: geringe Sichtbarkeit (Green Deal, Digital, ESG).</li>
+          <li><b>International</b>: zu regional, wenig Partner‑Nachweise.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Abhilfe (pflichtig auf der Website)</h3>
+        <ul class="list">
+          <li>Echter <b>Impact‑Dashboard</b> (Jobs, Startups, Patente, € EU‑Wins).</li>
+          <li>Seiten: <span class="mono">/eu-funding-success</span>, <span class="mono">/impact-dashboard</span>, <span class="mono">/international-partnerships</span>, <span class="mono">/sustainability-initiatives</span>, <span class="mono">/corporate-innovation-labs</span>, <span class="mono">/government-services</span>, <span class="mono">/success-metrics</span>.</li>
+          <li>SEO: European cybersecurity innovation; Digital Europe Programme partner; Industry 4.0; Green digital transition; EU startup ecosystem.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Charts: Streams -->
+    <section class="card fadein" style="margin-top:14px">
+      <h3>Umsatz: Ist vs Ziel (je Stream)</h3>
+      <div class="chart" id="revChart"></div>
+      <div class="legend">
+        <span><i class="dot"></i> Ist</span>
+        <span><i class="dot acc"></i> Ziel (ambitioniert)</span>
+      </div>
+      <div class="kv">Streams: Fördermittel, Mitgliedschaft, Beratung, Immobilien, Events.</div>
+    </section>
+
+    <!-- Mehr Visualisierungen -->
+    <section class="grid" style="margin-top:14px">
+      <div class="card fadein" style="grid-column:span 6">
+        <h3>Förder‑Funnel (Qualifizierung → Antrag → Konsortium → Zuschlag)</h3>
+        <div class="chart" id="funnelChart"></div>
+        <div class="kv">Ziel‑Hebel: EU‑Funding‑Office (3–5 Senior Grant Writer) + Brüssel‑Vertretung.</div>
+      </div>
+      <div class="card fadein" style="grid-column:span 6">
+        <h3>Mitgliedschaft — Premium‑Mix (Zielstruktur)</h3>
+        <div class="chart" id="pieChart"></div>
+        <div class="legend">
+          <span><i class="dot"></i> Corporate Gold (€50K)</span>
+          <span><i class="dot acc"></i> Strategic Partner (€100K + Equity)</span>
+          <span><i class="dot hot"></i> Sonstige Premium</span>
+        </div>
+      </div>
+      <div class="card fadein" style="grid-column:span 12">
+        <h3>Risiko‑Reduktion (Compliance‑Reifegrad)</h3>
+        <div class="kv">Themenfeld → aktueller Stand → Zielzustand (12 Monate)</div>
+        <table>
+          <thead><tr><th>Feld</th><th>Ist</th><th>Ziel</th></tr></thead>
+          <tbody>
+            <tr><td>DSGVO/Privacy</td><td>
+              <div class="prog"><div class="bar" style="width:55%"></div></div>
+            </td><td><div class="prog"><div class="bar" style="width:95%"></div></div></td></tr>
+            <tr><td>ISMS (ISO 27001)</td><td>
+              <div class="prog"><div class="bar" style="width:40%"></div></div>
+            </td><td><div class="prog"><div class="bar" style="width:90%"></div></div></td></tr>
+            <tr><td>Vergaberecht</td><td>
+              <div class="prog"><div class="bar" style="width:50%"></div></div>
+            </td><td><div class="prog"><div class="bar" style="width:92%"></div></div></td></tr>
+            <tr><td>ESG/Green Deal</td><td>
+              <div class="prog"><div class="bar" style="width:45%"></div></div>
+            </td><td><div class="prog"><div class="bar" style="width:90%"></div></div></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Strategieblöcke -->
+    <section class="grid" style="margin-top:14px">
+      <div class="card" style="grid-column:span 6">
+        <h3>🎯 Fördermittel (10×)</h3>
+        <ul class="list">
+          <li>EU Funding Office • 3–5 Senior‑Grant‑Writer • Brüssel‑Repräsentanz.</li>
+          <li>15–20 Programme parallel (Digital Europe, Horizon, RRF, REACT‑EU).</li>
+          <li class="ok">Ziel: $60M (heute ~ $6M).</li>
+        </ul>
+        <table>
+          <thead><tr><th>Programm</th><th>Volumen</th><th>Taktik</th></tr></thead>
+          <tbody>
+            <tr><td>Digital Europe (Cyber)</td><td>€390M (2025–27)</td><td>Fokus‑Lots, Konsortien</td></tr>
+            <tr><td>Horizon Europe</td><td>€95B bis 2027</td><td>RIA/IA, Partnerschaften</td></tr>
+            <tr><td>RRF / REACT‑EU</td><td>Nationale Fenster</td><td>Regionale Piloten</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card" style="grid-column:span 6">
+        <h3>🎯 Mitgliedschaft (5×) • Beratung (20×)</h3>
+        <ul class="list">
+          <li>Tiers: Corporate Gold (€50K), Strategic Partner (€100K + Equity), Gov Liaison (€25K).</li>
+          <li>Neue Segmente: internationale Corporates (€25K), Fonds (€15K), Hochschulen (€10K) → 200 Premium.</li>
+          <li>Beratung: EU‑Grant‑Services (€50–200K), Digitale Transformation (€500K–2M), Cyber Assessments (€100–500K), Innovationsstrategie (€300K–1M).</li>
+          <li class="ok">Ziele: Member $8.5M; Beratung $24M.</li>
+        </ul>
+      </div>
+      <div class="card" style="grid-column:span 6">
+        <h3>🎯 Immobilien (15×)</h3>
+        <ul class="list">
+          <li>Corporate Innovation Labs, Behörden‑Satelliten, Intl Hubs, Konferenzflächen.</li>
+          <li>Invest: $5M → ROI 225% in 3 Jahren.</li>
+          <li class="ok">Ziel: $11.25M.</li>
+        </ul>
+      </div>
+      <div class="card" style="grid-column:span 6">
+        <h3>🎯 Events & Sponsoring (30×)</h3>
+        <ul class="list">
+          <li>EU Cyber Summit (~€2M Sponsoring), C‑Level Roundtables (€50K/Monat), Gov‑Industry‑Foren (€100K), Intl Pitch Days (€200K).</li>
+          <li>Tiers: Platinum €500K, Gold €200K, Silver €75K.</li>
+          <li class="ok">Ziel: $12M.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Szenarien -->
+    <section class="card" style="margin-top:14px">
+      <h3>Szenarien: Konservativ / Ambitioniert / Moonshot</h3>
+      <div class="chart" id="scenarioChart"></div>
+      <div class="legend">
+        <span><i class="dot"></i> Konservativ</span>
+        <span><i class="dot acc"></i> Ambitioniert</span>
+        <span><i class="dot hot"></i> Moonshot</span>
+      </div>
+      <table style="margin-top:10px">
+        <thead><tr><th>Stream</th><th>Konservativ</th><th>Ambitioniert</th><th>Moonshot</th></tr></thead>
+        <tbody>
+          <tr><td>Gesamt</td><td>$48.5M</td><td>$97M</td><td>$970M</td></tr>
+          <tr><td>Fördermittel</td><td>$30M</td><td>$60M</td><td>$600M</td></tr>
+          <tr><td>Mitgliedschaft</td><td>$8.5M</td><td>$15M</td><td>$50M</td></tr>
+          <tr><td>Beratung</td><td>$6M</td><td>$15M</td><td>$200M</td></tr>
+          <tr><td>Immobilien</td><td>$3M</td><td>$5M</td><td>$100M</td></tr>
+          <tr><td>Events</td><td>$1M</td><td>$2M</td><td>$20M</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Roadmap -->
+    <section id="roadmap" class="card" style="margin-top:14px">
+      <h3>Roadmap (3 Jahre)</h3>
+      <div class="two">
+        <div>
+          <h4>Jahr 1 — Fundament ($25M)</h4>
+          <ul class="list">
+            <li>Website‑Overhaul: Förder‑Seiten, KPI, SEO.</li>
+            <li>EU Funding Office aufbauen; Premium‑Mitgliedschaft starten.</li>
+          </ul>
+          <h4>Jahr 2 — Skalierung ($50M)</h4>
+          <ul class="list">
+            <li>Expansion in 2 Länder; große Beratungsverträge.</li>
+            <li>Premium‑Flächen realisieren.</li>
+          </ul>
+          <h4>Jahr 3 — Führung ($97M+)</h4>
+          <ul class="list">
+            <li>Multi‑Country, EU‑Programm‑Partnerschaften, Marktführung.</li>
+          </ul>
+        </div>
+        <div>
+          <svg viewBox="0 0 800 180" width="100%" height="180" aria-label="Roadmap">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#5fa8ff"/>
+                <stop offset="100%" stop-color="#7cffc4"/>
+              </linearGradient>
+            </defs>
+            <rect x="20" y="70" width="760" height="8" fill="url(#g1)" rx="4"/>
+            <circle cx="100" cy="74" r="8" fill="#5fa8ff"/>
+            <circle cx="400" cy="74" r="8" fill="#7cffc4"/>
+            <circle cx="700" cy="74" r="8" fill="#ff6b6b"/>
+            <text x="70" y="120" fill="#9bb0c8" font-size="12">Jahr 1</text>
+            <text x="370" y="120" fill="#9bb0c8" font-size="12">Jahr 2</text>
+            <text x="670" y="120" fill="#9bb0c8" font-size="12">Jahr 3</text>
+          </svg>
+          <div class="kpi"><span class="badge">Invest: $15–20M</span><span class="badge">ROI: Break‑Even 18–24 Mon.; 3–5× bis J3</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section id="contact" class="card" style="margin-top:14px">
+      <h3>Kontakt</h3>
+      <p>Vorschlag: <b>30‑min Termin mit Geschäftsführung / Aufsichtsrat / Kuratorium</b>, um den 90‑Tage‑Plan verbindlich zu beschließen.</p>
+      <ul class="list">
+        <li>E‑Mail: <span class="mono">you@example.com</span></li>
+        <li>Telefon/Signal/Telegram: <span class="mono">@your_handle</span></li>
+        <li>Button: „Termin buchen“ (Calendly/Formular optional einbettbar)</li>
+      </ul>
+    </section>
+
+    <footer>
+      © CyberForum/CyberLab Wachstumsplan • Single‑File Build (inline CSS/JS/SVG). Sofort veröffentlichbar (GitHub Pages / Vercel / statisch).
+    </footer>
+  </div>
+
+<script>
+// ---------- Daten aus dem Briefing ----------
+const current = { Foerder:6.0, Mitglieder:1.7, Beratung:1.2, Immo:0.75, Events:0.4 };
+const targets = { Foerder:60.0, Mitglieder:15.0, Beratung:24.0, Immo:11.25, Events:12.0 };
+const szenarien = { Konservativ:48.5, Ambitioniert:97.0, Moonshot:970.0 };
+
+function drawBars(el, labels, aValues, bValues, colors){
+  const dpr = Math.max(1, window.devicePixelRatio || 1);
+  const W = el.clientWidth, H = el.clientHeight;
+  const c = document.createElement('canvas');
+  c.width = W * dpr; c.height = H * dpr; c.style.width = W+'px'; c.style.height = H+'px';
+  const ctx = c.getContext('2d');
+  ctx.scale(dpr, dpr);
+  ctx.fillStyle = '#0b0e12'; ctx.fillRect(0,0,W,H);
+
+  const padL=56, padR=14, padT=10, padB=28;
+  const innerW = W - padL - padR;
+  const innerH = H - padT - padB;
+  const maxVal = Math.max(...aValues, ...(bValues||[0])) * 1.15;
+
+  ctx.strokeStyle = '#1a2230'; ctx.lineWidth = 1;
+  const lines = 5;
+  for(let i=0;i<=lines;i++){
+    const y = padT + innerH - (i/lines)*innerH;
+    ctx.beginPath(); ctx.moveTo(padL,y); ctx.lineTo(W-padR,y); ctx.stroke();
+    const v = (maxVal*(i/lines)).toFixed(0);
+    ctx.fillStyle = '#9bb0c8'; ctx.font = '12px system-ui';
+    ctx.fillText(v, 6, y+4);
+  }
+
+  const n = labels.length;
+  const groupW = innerW / n;
+  const barW = bValues ? (groupW*0.6)/2 : (groupW*0.6);
+  const gap = groupW*0.4;
+
+  for(let i=0;i<n;i++){
+    const x0 = padL + i*groupW + gap/2;
+    ctx.fillStyle = '#9bb0c8'; ctx.font = '12px system-ui';
+    ctx.fillText(labels[i], x0, H-10);
+
+    const hA = (aValues[i]/maxVal)*innerH;
+    ctx.fillStyle = colors[0];
+    ctx.fillRect(x0, padT + innerH - hA, barW, hA);
+
+    if(bValues){
+      const hB = (bValues[i]/maxVal)*innerH;
+      ctx.fillStyle = colors[1];
+      ctx.fillRect(x0+barW+6, padT + innerH - hB, barW, hB);
+    }
+  }
+
+  el.innerHTML=''; el.appendChild(c);
+}
+
+// Einfache Kreisdiagramm‑Darstellung
+function drawPie(el, values, colors, labels){
+  const dpr = Math.max(1, window.devicePixelRatio || 1);
+  const W = el.clientWidth, H = el.clientHeight;
+  const c = document.createElement('canvas');
+  c.width = W * dpr; c.height = H * dpr; c.style.width = W+'px'; c.style.height = H+'px';
+  const ctx = c.getContext('2d');
+  ctx.scale(dpr, dpr);
+  ctx.fillStyle = '#0b0e12'; ctx.fillRect(0,0,W,H);
+
+  const total = values.reduce((a,b)=>a+b,0);
+  let start = -Math.PI/2;
+  const R = Math.min(W,H)*0.35;
+  const cx = W/2, cy = H/2;
+
+  for(let i=0;i<values.length;i++){
+    const ang = (values[i]/total)*Math.PI*2;
+    ctx.beginPath();
+    ctx.moveTo(cx,cy);
+    ctx.fillStyle = colors[i%colors.length];
+    ctx.arc(cx,cy,R,start,start+ang);
+    ctx.closePath(); ctx.fill();
+    start += ang;
+  }
+
+  ctx.fillStyle = '#9bb0c8'; ctx.font = '12px system-ui';
+  for(let i=0;i<labels.length;i++){
+    ctx.fillText(labels[i], 10, 18 + i*16);
+  }
+
+  el.innerHTML=''; el.appendChild(c);
+}
+
+// Trichter (Funnel) als horizontale Balken
+function drawFunnel(el, steps){
+  const dpr = Math.max(1, window.devicePixelRatio || 1);
+  const W = el.clientWidth, H = el.clientHeight;
+  const c = document.createElement('canvas');
+  c.width = W * dpr; c.height = H * dpr; c.style.width = W+'px'; c.style.height = H+'px';
+  const ctx = c.getContext('2d');
+  ctx.scale(dpr, dpr);
+  ctx.fillStyle = '#0b0e12'; ctx.fillRect(0,0,W,H);
+
+  const pad = 14;
+  const barH = (H - pad*2) / (steps.length*1.2);
+  const max = Math.max(...steps.map(s=>s.v));
+  steps.forEach((s, i)=>{
+    const y = pad + i*barH*1.2;
+    const w = (s.v / max) * (W - pad*2);
+    ctx.fillStyle = s.c;
+    ctx.fillRect(pad, y, w, barH);
+    ctx.fillStyle = '#9bb0c8'; ctx.font = '12px system-ui';
+    ctx.fillText(`${s.label} — ${s.v}`, pad, y - 2);
+  });
+
+  el.innerHTML=''; el.appendChild(c);
+}
+
+// Streams‑Barchart
+const revLabels = ['Förder','Mitgl','Berat','Immo','Events'];
+const aVals = [6.0, 1.7, 1.2, 0.75, 0.4];
+const bVals = [60.0, 15.0, 24.0, 11.25, 12.0];
+drawBars(document.getElementById('revChart'), revLabels, aVals, bVals, ['#5fa8ff','#7cffc4']);
+
+// Szenarien
+(function(){
+  const el = document.getElementById('scenarioChart');
+  const labels = ['Konservativ','Ambitioniert','Moonshot'];
+  const vals = [48.5, 97.0, 970.0];
+  drawBars(el, labels, vals, null, ['#5fa8ff']);
+})();
+
+// Funnel
+const funnelSteps = [
+  {label:'Qualifizierung', v: 200, c:'#5fa8ff'},
+  {label:'Antrag erstellt', v: 120, c:'#6db4ff'},
+  {label:'Konsortium fix', v: 70,  c:'#7cffc4'},
+  {label:'Zuschlag',       v: 30,  c:'#27d17f'}
+];
+drawFunnel(document.getElementById('funnelChart'), funnelSteps);
+
+// Pie
+drawPie(document.getElementById('pieChart'), [50,30,20], ['#5fa8ff','#7cffc4','#ff6b6b'], ['Corporate Gold','Strategic Partner','Sonstige']);
+
+// Animate progress bars
+document.querySelectorAll('.bar').forEach((b)=>{
+  const w = b.style.width; b.style.width = '0%';
+  setTimeout(()=>{ b.style.transition='width 900ms ease'; b.style.width = w; }, 150);
+});
+
+// Responsiveness
+window.addEventListener('resize', ()=>{
+  drawBars(document.getElementById('revChart'), revLabels, aVals, bVals, ['#5fa8ff','#7cffc4']);
+  (function(){
+    const el = document.getElementById('scenarioChart');
+    const labels = ['Konservativ','Ambitioniert','Moonshot'];
+    const vals = [48.5, 97.0, 970.0];
+    drawBars(el, labels, vals, null, ['#5fa8ff']);
+  })();
+  drawFunnel(document.getElementById('funnelChart'), funnelSteps);
+  drawPie(document.getElementById('pieChart'), [50,30,20], ['#5fa8ff','#7cffc4','#ff6b6b'], ['Corporate Gold','Strategic Partner','Sonstige']);
+});
+</script>
+</body>
+</html>

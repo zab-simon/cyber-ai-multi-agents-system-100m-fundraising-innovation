@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Index</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: #0b0b0f;
+      color: #e6e6ea;
+      display: grid;
+      min-height: 100vh;
+      place-items: center;
+      padding: 24px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 900px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    a.btn {
+      display: grid;
+      place-items: center;
+      text-decoration: none;
+      padding: 32px 24px;
+      font-size: clamp(28px, 4vw, 40px);
+      font-weight: 800;
+      border-radius: 20px;
+      border: 2px solid #2c2c39;
+      background: linear-gradient(180deg, #151520, #0f0f18);
+      box-shadow:
+        0 10px 25px rgba(0,0,0,.35),
+        inset 0 0 0 1px rgba(255,255,255,.04);
+      transition: transform .08s ease, box-shadow .2s ease, border-color .2s ease;
+      text-align: center;
+      user-select: none;
+    }
+    a.btn:hover, a.btn:focus-visible {
+      transform: translateY(-2px);
+      border-color: #3d3d56;
+      box-shadow:
+        0 14px 30px rgba(0,0,0,.45),
+        0 0 0 6px rgba(100, 108, 255, .18) inset;
+      outline: none;
+    }
+    .title {
+      margin: 0 0 20px 0;
+      font-size: clamp(22px, 3vw, 28px);
+      font-weight: 700;
+      letter-spacing: .3px;
+      color: #b9b9c9;
+      text-align: center;
+    }
+    footer {
+      margin-top: 18px;
+      text-align: center;
+      font-size: 12px;
+      opacity: .6;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1 class="title">Pages</h1>
+    <div class="grid">
+      <a class="btn" href="1.html">1</a>
+      <a class="btn" href="2.html">2</a>
+      <a class="btn" href="3.html">3</a>
+      <a class="btn" href="4.html">4</a>
+      <a class="btn" href="5.html">5</a>
+      <a class="btn" href="6.html">6</a>
+      <a class="btn" href="7.html">7</a>
+      <a class="btn" href="8.html">8</a>
+    </div>
+    <footer>index.html</footer>
+  </div>
+</body>
+</html>
